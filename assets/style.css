@@ -60,7 +60,7 @@ th{background:#eef6f4}
 padding:12px 16px;margin:16px 0}
 .note strong{color:#7a5b12}
 .callout{background:#eef6f4;border:1px solid #bcdcd6;border-radius:10px;padding:14px 16px;margin:16px 0}
-.sos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.sos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
 .sos div{background:#b91c1c;color:#fff;border-radius:10px;padding:14px;text-align:center}
 .sos div b{display:block;font-size:1.6rem}
 .sos div span{font-size:.9rem}
