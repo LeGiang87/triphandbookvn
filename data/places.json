@@ -5,7 +5,7 @@
     "province_slug": "hanoi",
     "address": "Phu Minh Commune, Soc Son District, Hanoi",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Noi+Bai+International+Airport+Hanoi",
-    "price": "Bus 86 about 45,000 VND (~$2); GrabCar 250,000-350,000 VND (~$10-13); metered taxi 300,000-450,000 VND (~$12-17) plus tolls",
+    "price": "Bus 86 about 45,000–50,000 VND (~$2); GrabCar 250,000-350,000 VND (~$10-13); metered taxi 300,000-450,000 VND (~$12-17) plus tolls",
     "hours": "Open 24 hours",
     "type": "station",
     "tip": "Use the marked Grab pickup zone outside arrivals; ignore touts inside the terminal."
@@ -49,8 +49,8 @@
     "province_slug": "hanoi",
     "address": "Hoan Kiem District, Hanoi (Ngoc Son Temple is reached by the Huc Bridge on the lake's island)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Hoan+Kiem+Lake+Ngoc+Son+Temple+Hanoi",
-    "price": "Lakeside free; Ngoc Son Temple 50,000 VND (~$2) per person",
-    "hours": "Lakeside 24 hours; Ngoc Son Temple about 07:00-18:00 weekdays, 07:00-22:00 weekends (go by the board at the gate); walking street 19:00 Friday to 24:00 Sunday",
+    "price": "Lakeside free; Ngoc Son Temple 30,000–50,000 VND (~$1–2) per person",
+    "hours": "Lakeside 24 hours; Ngoc Son Temple about 07:00-18:00 weekdays, 07:00-21:00 weekends (go by the board at the gate); walking street 19:00 Friday to 24:00 Sunday",
     "type": "attraction",
     "tip": "Come at 06:00 for tai chi and morning exercise, or on a weekend evening for the car-free walking street."
   },
@@ -511,7 +511,7 @@
     "province_slug": "ha-long",
     "address": "9 Ha Long Street, Bai Chay Ward, Ha Long City, Quang Ninh Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Sun+World+Ha+Long",
-    "price": "Queen Cable Car about 350,000-380,000 VND (~$13-15) per adult; children 1-1.4 m about 250,000-280,000 VND; under 1 m free (sources differ — check the official ticket page)",
+    "price": "Queen Cable Car 380,000 VND (~$15) per adult; children 1-1.4 m 280,000 VND (~$11); under 1 m free (Sun World 2026 price list)",
     "hours": "About 14:00-20:00 Mon-Fri, 09:00-20:00 Sat-Sun (check the official schedule; hours change with season and maintenance)",
     "type": "attraction",
     "tip": "Go at sunset for the view over Cua Luc Bay and the city. Dragon Park has been suspended since June 2026."
@@ -646,7 +646,7 @@
     "price": "Not verified",
     "hours": "Emergency 24 hours",
     "type": "hospital",
-    "tip": "The large provincial public hospital. Phone 0203 3825 499 (found in one listing — see Unverified)."
+    "tip": "The large provincial public hospital. Phone 0203 3825 499 (verified against the hospital's own site and the UK government medical facilities list, 06/12/2026)."
   },
   {
     "name": "Hanoi French Hospital (nearest international hospital to the bay by road)",
@@ -707,7 +707,7 @@
     "name": "Ninh Binh Railway Station (new station)",
     "province": "Ninh Binh",
     "province_slug": "ninh-binh",
-    "address": "Ngo Gia Tu Street, Nam Binh Ward, Ninh Binh City, Ninh Binh Province",
+    "address": "Ngo Gia Tu Street, Hoa Lu Ward, Ninh Binh Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Ninh+Binh+Railway+Station+Ngo+Gia+Tu",
     "price": "Not verified",
     "hours": "Not verified — check dsvn.vn for train times",
@@ -762,9 +762,9 @@
     "name": "Trang An Scenic Landscape Complex",
     "province": "Ninh Binh",
     "province_slug": "ninh-binh",
-    "address": "Trang An Boat Pier, Ninh Xuan Commune, Hoa Lu District, Ninh Binh Province",
+    "address": "Trang An Boat Pier, Ninh Xuan Commune, Hoa Lu District, Ninh Binh Province (now Tay Hoa Lu ward)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Trang+An+Scenic+Landscape+Complex+Ninh+Binh",
-    "price": "Boat ticket 300,000 VND (~$12) per adult; children 1-1.3 m: 150,000 VND; under 1 m: free",
+    "price": "Boat ticket 250,000–300,000 VND (~$10–12) per adult (300,000 VND since 1 January 2026; older sources still show 250,000 VND); children 1-1.3 m: 150,000 VND; under 1 m: free",
     "hours": "About 07:00-17:00 daily; last boat about 16:00",
     "type": "attraction",
     "tip": "Go at 07:00-08:30 for mist on the water and the shortest queue."
@@ -773,7 +773,7 @@
     "name": "Tam Coc Boat Pier (Van Lam Pier)",
     "province": "Ninh Binh",
     "province_slug": "ninh-binh",
-    "address": "Van Lam Hamlet, Ninh Hai Commune, Hoa Lu District, Ninh Binh Province",
+    "address": "Van Lam Hamlet, Ninh Hai Commune, Hoa Lu District, Ninh Binh Province (now Nam Hoa Lu ward)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Tam+Coc+Boat+Pier+Ninh+Binh",
     "price": "250,000 VND (~$10) including sightseeing + boat; package with electric car 350,000 VND (~$13)",
     "hours": "Ticket sales about 07:30-17:00",
@@ -784,7 +784,7 @@
     "name": "Bich Dong Pagoda",
     "province": "Ninh Binh",
     "province_slug": "ninh-binh",
-    "address": "Dam Khe Hamlet, Ninh Hai Commune, Hoa Lu District, Ninh Binh Province (about 2-2.5 km from Tam Coc Boat Pier)",
+    "address": "Dam Khe Hamlet, Ninh Hai Commune, Hoa Lu District, Ninh Binh Province (now Nam Hoa Lu ward; about 2-2.5 km from Tam Coc Boat Pier)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Bich+Dong+Pagoda+Ninh+Binh",
     "price": "Included in the combined Tam Coc ticket package",
     "hours": "Daytime; go before 08:00 for a quiet visit",
@@ -795,9 +795,9 @@
     "name": "Hang Mua (Mua Cave)",
     "province": "Ninh Binh",
     "province_slug": "ninh-binh",
-    "address": "Khe Dau Ha Hamlet, Ninh Xuan Commune, Hoa Lu District, Ninh Binh Province",
+    "address": "Khe Dau Ha Hamlet, Ninh Xuan Commune, Hoa Lu District, Ninh Binh Province (now Hoa Lu ward)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Hang+Mua+Ninh+Binh",
-    "price": "100,000 VND (~$4) per most 2026 sources — some newer sources say 150,000 VND, check at the gate",
+    "price": "150,000 VND (~$6) per person over 1 m tall; children under 1 m free — price rose from 100,000 VND on 1 April 2026 (2026 provincial price list); check at the gate",
     "hours": "Daytime; climb before 09:00 or after 15:30",
     "type": "viewpoint",
     "tip": "Sunset from the top is the classic Ninh Binh photo; the lotus lake below blooms in June-July."
@@ -806,7 +806,7 @@
     "name": "Bai Dinh Pagoda",
     "province": "Ninh Binh",
     "province_slug": "ninh-binh",
-    "address": "Bai Dinh Mountain, Gia Sinh Commune, Gia Vien District, Ninh Binh Province",
+    "address": "Bai Dinh Mountain, Gia Sinh Commune, Gia Vien District, Ninh Binh Province (now Tay Hoa Lu ward)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Bai+Dinh+Pagoda+Ninh+Binh",
     "price": "Entry free; electric car about 60,000-100,000 VND (~$2-4) return (sources do not agree by route — check at the counter); Bao Thap tower about 60,000 VND (~$2)",
     "hours": "About 06:00-22:00",
@@ -817,7 +817,7 @@
     "name": "Hoa Lu Ancient Capital",
     "province": "Ninh Binh",
     "province_slug": "ninh-binh",
-    "address": "Truong Yen Commune, Hoa Lu District, Ninh Binh Province",
+    "address": "Truong Yen Commune, Hoa Lu District, Ninh Binh Province (now Tay Hoa Lu ward)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Hoa+Lu+Ancient+Capital+Ninh+Binh",
     "price": "20,000 VND (~$1); children 6-15: 10,000 VND",
     "hours": "Daytime",
@@ -850,7 +850,7 @@
     "name": "Am Tien Cave (Tuyet Tinh Coc)",
     "province": "Ninh Binh",
     "province_slug": "ninh-binh",
-    "address": "Yen Thanh Hamlet, Truong Yen Commune, Hoa Lu District, Ninh Binh Province",
+    "address": "Yen Thanh Hamlet, Truong Yen Commune, Hoa Lu District, Ninh Binh Province (now Tay Hoa Lu ward)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Am+Tien+Cave+Ninh+Binh",
     "price": "About 50,000 VND (~$2) — not verified from an official source, check at the gate",
     "hours": "Daytime; best in the morning",
@@ -861,7 +861,7 @@
     "name": "Thung Nham Bird Garden",
     "province": "Ninh Binh",
     "province_slug": "ninh-binh",
-    "address": "Hai Nham Hamlet, Ninh Hai Commune, Hoa Lu District, Ninh Binh Province",
+    "address": "Hai Nham Hamlet, Ninh Hai Commune, Hoa Lu District, Ninh Binh Province (now Nam Hoa Lu ward)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Thung+Nham+Ninh+Binh",
     "price": "Not verified — check at the gate, prices change with the season",
     "hours": "Not verified — best late afternoon when birds return to roost",
@@ -872,7 +872,7 @@
     "name": "Thai Vi Temple",
     "province": "Ninh Binh",
     "province_slug": "ninh-binh",
-    "address": "Van Lam Hamlet, Ninh Hai Commune, Hoa Lu District, Ninh Binh Province",
+    "address": "Van Lam Hamlet, Ninh Hai Commune, Hoa Lu District, Ninh Binh Province (now Nam Hoa Lu ward)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Thai+Vi+Temple+Ninh+Binh",
     "price": "Not verified — check at the gate",
     "hours": "Daytime",
@@ -1105,7 +1105,7 @@
     "province_slug": "sa-pa",
     "address": "120 Le Duan Street, Hoan Kiem District, Hanoi",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Hanoi+Railway+Station+120+Le+Duan+Hanoi",
-    "price": "Train berth to Lao Cai from about 475,000 VND (~$18)",
+    "price": "Train berth to Lao Cai from about 384,000–475,000 VND (~$15–18)",
     "hours": "Not verified — check the timetable at the station or on dsvn.vn",
     "type": "station",
     "tip": "Overnight trains leave late evening; arrive at the station 30 minutes early."
@@ -1127,7 +1127,7 @@
     "province_slug": "sa-pa",
     "address": "Hoang Lien Station, Muong Hoa Valley, about 3 km from Sa Pa town centre, Lao Cai Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Sun+World+Fansipan+Legend+Sa+Pa",
-    "price": "Cable car return: adult 850,000 VND (~$33), child 1–1.4 m 550,000 VND (~$21), under 1 m free. Muong Hoa mountain train return: 200,000 VND (~$8). Full journey with both funiculars: 1,370,000 VND (~$53) adult. Saturday and holiday cable car tickets may be 900,000 VND (~$35).",
+    "price": "Cable car return: adult 850,000–900,000 VND (~$33–35; 900,000 VND on Saturdays and holidays), child 1–1.4 m 550,000 VND (~$21), under 1 m free. Muong Hoa mountain train return: 200,000 VND (~$8). Full journey with both funiculars: 1,370,000 VND (~$53) adult.",
     "hours": "Not verified — published hours vary by source (around 7:30–17:00); check on the day, and check for maintenance closures before you plan around it.",
     "type": "attraction",
     "tip": "Go only on a clear morning. If the summit is in cloud from town, save your money for another day — the view is the whole point. The cable car takes about 15 minutes; from the top station it is a climb of about 600 steps to the 3,143 m summit marker, or take the summit funicular."
@@ -1347,7 +1347,7 @@
     "province_slug": "phong-nha",
     "address": "Paradise Cave, Phong Nha-Ke Bang National Park, about 30 minutes' drive from Phong Nha town, Quang Tri Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Paradise+Cave+Phong+Nha",
-    "price": "Entry about 250,000 VND (~$10) per adult; some sources list 270,000 VND (~$10) including the electric buggy. Buggy separately about 60,000 VND (~$2) return. Children 1.1–1.3 m about 125,000 VND (~$5); under 1.1 m free.",
+    "price": "Entry 270,000 VND (~$10) per adult including the electric buggy. Children 1.1–1.3 m 145,000 VND (~$6); under 1.1 m free.",
     "hours": "About 7:00–16:30 daily",
     "type": "attraction",
     "tip": "The show-stopper. Discovered in 2005, it runs for more than 30 km, but visitors walk about the first kilometre on a wooden boardwalk through enormous chambers of glittering stalactites. Go when it opens or after 14:00, when the tour groups have moved on. Allow 2.5 hours including the walk or buggy ride from the car park."
@@ -1358,7 +1358,7 @@
     "province_slug": "phong-nha",
     "address": "Phong Nha Cave boat station, Son River, Phong Nha town, Quang Tri Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Phong+Nha+Cave+Phong+Nha",
-    "price": "Entry 150,000 VND (~$6) per person plus a shared boat — the boat costs about 550,000 VND (~$21) split between up to 12 people (sources list 360,000–700,000 VND for the boat, so check the board). Children under 1.3 m free.",
+    "price": "Entry 150,000 VND (~$6) per person plus a shared boat — the boat costs 700,000 VND (~$27) per boat for up to 12 people, split between passengers. Children under 1.3 m free.",
     "hours": "About 7:30–16:00 daily",
     "type": "attraction",
     "tip": "The classic: a boat ride up the Son River and into a cave of still water and pale formations. Allow about 2 hours. Go early to share a boat quickly — if you arrive alone, you wait until enough people gather or pay for the whole boat yourself. Closed when the river floods, usually October–November."
@@ -1369,7 +1369,7 @@
     "province_slug": "phong-nha",
     "address": "Chay River, about 20 minutes from Phong Nha town, Phong Nha-Ke Bang National Park, Quang Tri Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Dark+Cave+Phong+Nha",
-    "price": "Full package about 450,000 VND (~$17) per adult including zipline, kayaking, cave walk and mud bath; some sources list 350,000 VND (~$13) for a shorter package. Check at the counter.",
+    "price": "Full package about 350,000–450,000 VND (~$13–17) per adult including zipline, kayaking, cave walk and mud bath (350,000 VND for a shorter package). Check at the counter.",
     "hours": "Not verified — daytime only; check on the day",
     "type": "attraction",
     "tip": "The fun one: a 400 m zipline across the Chay River to the cave entrance, then a swim into the dark with a head torch and a wade through a chamber of warm mud. Allow about 3–4 hours. You must weigh over 40 kg for the zipline. Wear clothes you do not mind ruining, and bring a change of clothes."
@@ -1730,7 +1730,7 @@
     "name": "Da Nang Railway Station",
     "province": "Da Nang",
     "province_slug": "da-nang",
-    "address": "791 Hai Phong Street, Thanh Khe District, Da Nang (main gate at 200 Hai Phong Street)",
+    "address": "791 Hai Phong Street, Thanh Khe District, Da Nang",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Da+Nang+Railway+Station",
     "price": "Da Nang–Hue train 100,000–250,000 VND (~$4–10)",
     "hours": "Open daily from early morning to late evening",
@@ -1743,7 +1743,7 @@
     "province_slug": "da-nang",
     "address": "Ba Na Hills, Hoa Ninh Commune, Hoa Vang District, Da Nang (about 25 km west of the city centre)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Ba+Na+Hills+Da+Nang",
-    "price": "Cable-car ticket about 950,000–1,000,000 VND (~$37–38) per adult; children 1–1.4 m about 750,000–800,000 VND (~$29–31); under 1 m free. Da Nang residents pay less. Combo ticket with lunch buffet about 1,250,000–1,300,000 VND (~$48–50). Prices vary by source — check at the ticket counter.",
+    "price": "Cable-car ticket 1,000,000 VND (~$38) per adult; children 1–1.4 m and visitors over 70: 800,000 VND (~$31); under 1 m free. Da Nang residents pay less (650,000 VND adult / 550,000 VND child). Combo ticket with lunch buffet 1,300,000 VND (~$49) per adult. These are the official 2026 prices (valid to 31 December 2026); 2027 prices not yet announced — check at the ticket counter.",
     "hours": "Cable car 08:00–22:00 daily; Golden Bridge area 08:00–18:30",
     "type": "attraction",
     "tip": "Go early — the bridge is quietest before 09:00, and the mountain is often clearest in the morning before the clouds roll in. Since 2026, tickets are valid for 3 consecutive days with unlimited cable-car rides."
@@ -1755,7 +1755,7 @@
     "address": "81 Huyen Tran Cong Chua Street, Ngu Hanh Son District, Da Nang (about 8 km south of the centre, on the road to Hoi An)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Marble+Mountains+Da+Nang",
     "price": "Thuy Son Mountain entry 40,000 VND (~$1.50) per adult; students 10,000 VND (~$0.40); under 6 free. Elevator 15,000 VND (~$0.60) one way, 30,000 VND (~$1.15) return. Am Phu Cave is a separate 20,000 VND (~$0.80).",
-    "hours": "07:00–17:30 daily (some sources say 17:00; ticket sales stop around 17:00)",
+    "hours": "07:00–17:30 daily (ticket sales stop around 17:00)",
     "type": "attraction",
     "tip": "Climb to Huyen Khong Cave between 09:00 and 11:00, when sunlight pours through the cave opening. Bring cash — the gate is cash-only. Wear shoes with grip; the stone steps are steep and slippery when wet."
   },
@@ -1788,7 +1788,7 @@
     "address": "Nguyen Van Linh Street, Hai Chau District, Da Nang (spans the Han River)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Dragon+Bridge+Da+Nang",
     "price": "Free",
-    "hours": "Open 24 hours; fire and water show on weekend evenings at 21:00 (Friday–Sunday according to most sources; some list Saturday–Sunday only — check locally)",
+    "hours": "Open 24 hours; fire and water show at 21:00 on Friday, Saturday and Sunday (Danang Fantasticity, the city's official tourism portal)",
     "type": "attraction",
     "tip": "Watch from the riverside walkway on the east bank for the full view of the dragon. Arrive by 20:30 for a good spot, and expect crowds."
   },
@@ -1799,7 +1799,7 @@
     "address": "02 2 Thang 9 Street, Hai Chau District, Da Nang (near the Dragon Bridge)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Museum+of+Cham+Sculpture+Da+Nang",
     "price": "60,000 VND (~$2.30) per adult; students 10,000–20,000 VND (~$0.40–0.80); under 16 free",
-    "hours": "07:00–17:00 daily (some sources say 07:30–17:00; ticket desk closes around 16:30)",
+    "hours": "07:00–17:00 daily (ticket desk closes around 16:30)",
     "type": "attraction",
     "tip": "The world's largest collection of Cham sculpture — sandstone gods and temple carvings from the ancient Champa kingdom, including many pieces recovered from My Son. Allow about an hour."
   },
@@ -1955,7 +1955,7 @@
     "price": "Walking the streets is free. Since 10 August 2026, entry to each heritage building costs 20,000 VND (~$0.80) per person, the same for Vietnamese and foreign visitors; children under 16 free. The old 120,000 VND ticket is no longer sold.",
     "hours": "Ticket booths 07:00–21:30 in summer, to 21:00 in winter; heritage sites about 08:30–17:30",
     "type": "attraction",
-    "tip": "The 20,000 VND ticket covers one of 22 heritage sites — the assembly halls, old houses and museums. Buy tickets only at the official booths. On the full-moon lantern night each month, the electric lights go off around 18:00–22:00 and the town glows by lantern alone; remaining 2026 dates are 22 November and 22 December."
+    "tip": "The 20,000 VND ticket covers one of 22 heritage sites — the assembly halls, old houses and museums. Buy tickets only at the official booths. On the full-moon lantern night each month, the electric lights go off around 18:00–22:00 and the town glows by lantern alone; the last 2026 date is Tuesday 22 December."
   },
   {
     "name": "Japanese Covered Bridge (Chua Cau)",
@@ -2183,7 +2183,7 @@
     "province_slug": "hoi-an",
     "address": "Pham Phan Street, Thanh Ha, Hoi An (about 3 km west of the Ancient Town)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Thanh+Ha+Pottery+Village+Hoi+An",
-    "price": "Entrance ticket about 35,000 VND (~$1) per adult, 15,000 VND (~$0.60) per child (some sources list 30,000 VND — see Unverified); pottery-making about 30,000-40,000 VND (~$1-2) per person at the museum workshop; small souvenirs from about 20,000 VND (~$1)",
+    "price": "Entrance ticket about 30,000–35,000 VND (~$1–1.35) per adult, 15,000 VND (~$0.60) per child; pottery-making about 30,000-40,000 VND (~$1-2) per person at the museum workshop; small souvenirs from about 20,000 VND (~$1)",
     "hours": "08:00-17:00 daily",
     "type": "attraction",
     "tip": "The ticket includes a small gift (usually a clay animal whistle) and a voucher for the museum shop. If a workshop asks you to buy a 200,000-800,000 VND piece to take part, walk to the next one — the standard making fee is small."
@@ -2492,7 +2492,7 @@
     "address": "3 Huynh Thuc Khang Street, Da Lat City, Lam Dong Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Crazy+House+Da+Lat",
     "price": "Adult 80,000 VND (~$3), child 30,000 VND (~$1)",
-    "hours": "Not verified — daytime; check on Google Maps before you go",
+    "hours": "Daily 08:30–18:00 (some listings say until 19:00)",
     "type": "attraction",
     "tip": "A surreal, tree-shaped house designed by architect Dang Viet Nga — winding staircases, cave-like rooms, animal-themed spaces and narrow bridges with no railings. Go early in the morning to have it nearly to yourself, and hold small children's hands on the stairs. Allow 1–1.5 hours."
   },
@@ -2502,8 +2502,8 @@
     "province_slug": "da-lat",
     "address": "Datanla Waterfall, Prenn Pass, National Highway 20, about 5 km south of Da Lat city centre, Lam Dong Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Datanla+Waterfall+Da+Lat",
-    "price": "Entrance about 50,000 VND (~$2); the new 2.4 km alpine coaster about 250,000 VND (~$10) round trip",
-    "hours": "Not verified — daytime; check on Google Maps before you go",
+    "price": "Entrance 80,000 VND (~$3) adult, 50,000 VND (~$2) child; the 2.4 km alpine coaster (Line 3) 250,000 VND (~$10) return adult, 150,000 VND (~$6) child; the shorter coaster (Line 1) 110,000 VND one way / 130,000 VND return adult",
+    "hours": "Daily 07:15–17:00 (last entry 16:30)",
     "type": "attraction",
     "tip": "The waterfall itself is a 20 m cascade in the forest; the alpine coaster is the real draw — you control your own speed as you glide down through the pines. Go on a weekday morning to avoid queues. Allow 1.5–2 hours."
   },
@@ -2514,7 +2514,7 @@
     "address": "Langbiang Mountain, about 12 km north of Da Lat city centre, Lac Duong District, Lam Dong Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Langbiang+Mountain+Da+Lat",
     "price": "Entrance adult 50,000 VND (~$2), child under 1.2 m 25,000 VND (~$1). Shared jeep to Radar Peak about 120,000 VND (~$5) per person; a private jeep for up to 6 people about 720,000 VND (~$28).",
-    "hours": "About 7:00–21:00 daily (not verified — check on arrival)",
+    "hours": "Daily 07:30–17:00",
     "type": "viewpoint",
     "tip": "Da Lat's highest mountain at 2,167 m, with views over the city, Golden and Silver streams, and Suoi Vang Lake. Hike the road to the 1,929 m Radar Peak in about 2 hours, or take the jeep (15–20 minutes) and save your knees. Best November to March, when the skies are clearest. Bring a jacket — it is windy at the top."
   },
@@ -2535,8 +2535,8 @@
     "province_slug": "da-lat",
     "address": "Truc Lam Zen Monastery, Tuyen Lam Lake, about 6 km south of Da Lat city centre, Lam Dong Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Truc+Lam+Zen+Monastery+Da+Lat",
-    "price": "Free entry to the monastery; cable car from Robin Hill about 100,000–150,000 VND (~$4–6) one way (not verified — check at the counter)",
-    "hours": "Not verified",
+    "price": "Free entry to the monastery; cable car from Robin Hill 120,000 VND (~$5) one way or 150,000 VND (~$6) return for adults (children 100,000 VND one way / 120,000 VND return)",
+    "hours": "Monastery 07:00–17:00 daily; cable car Mon–Fri 07:30–12:00 and 13:00–17:00, Sat–Sun 07:30–17:00",
     "type": "attraction",
     "tip": "A peaceful working monastery in pine forest above a still lake — the quietest, most beautiful place in Da Lat. Dress modestly (cover shoulders and knees), speak softly, and do not photograph monks without asking. The cable car from Robin Hill gives you a lovely ride over the forest. Allow half a day with the lake."
   },
@@ -2546,8 +2546,8 @@
     "province_slug": "da-lat",
     "address": "Tuyen Lam Lake area, about 13 km south of Da Lat city centre, Lam Dong Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Clay+Tunnel+Da+Lat",
-    "price": "About 120,000 VND (~$5) per person (not verified — check at the counter)",
-    "hours": "Not verified",
+    "price": "120,000 VND (~$5) per adult; children 1.1–1.3 m 50,000 VND (~$2), under 1.1 m free",
+    "hours": "Daily 07:30–17:00",
     "type": "attraction",
     "tip": "A long outdoor sculpture tunnel telling Da Lat's history in red clay — part art, part photo playground, with lake views at the end. Best combined with Truc Lam Monastery and Tuyen Lam Lake in one half-day."
   },
@@ -3209,7 +3209,7 @@
     "price": "Round-trip cable car including Sun World Hon Thom (Aquatopia water park and Exotica Village): 850,000 VND (~$33) per adult; 700,000 VND (~$27) for children 1–1.4 m; free for children under 1 m",
     "hours": "Cable car runs in two blocks, roughly 9:00–11:30 and 13:30–17:00 daily, with a midday break; island attractions close around 16:45",
     "type": "attraction",
-    "tip": "At 7.9 km, this is the world's longest three-wire sea-crossing cable car, and the 15-minute ride over the An Thoi archipelago is unforgettable. Cross in the morning block — you get about seven hours on the island for the same ticket, versus about three if you cross at 13:30. Some older guides still list 700,000 VND; the current 2026 price is 850,000 VND. Confirm the schedule on the day, as it changes with weather and maintenance."
+    "tip": "At 7.9 km, this is the world's longest three-wire sea-crossing cable car, and the 15-minute ride over the An Thoi archipelago is unforgettable. Cross in the morning block — you get about seven hours on the island for the same ticket, versus about three if you cross at 13:30. Some older guides still list 700,000 VND for adults; the current 2026 price is 850,000 VND — treat the adult fare as 700,000–850,000 VND and confirm at the counter. Confirm the schedule on the day, as it changes with weather and maintenance."
   },
   {
     "name": "Vinpearl Safari Phu Quoc",
