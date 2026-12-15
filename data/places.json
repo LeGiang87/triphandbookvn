@@ -808,7 +808,7 @@
     "province_slug": "ninh-binh",
     "address": "Bai Dinh Mountain, Gia Sinh Commune, Gia Vien District, Ninh Binh Province (now Tay Hoa Lu ward)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Bai+Dinh+Pagoda+Ninh+Binh",
-    "price": "Entry free; electric car about 60,000-100,000 VND (~$2-4) return (sources do not agree by route — check at the counter); Bao Thap tower about 60,000 VND (~$2)",
+    "price": "Entry free; electric car return about 150,000 VND (~$6) per adult, 100,000 VND (~$4) for children 1-1.3 m (2026 provincial price list, from 15 February 2026); transfer package including Bao Thap tower about 300,000 VND (~$12) per adult, 210,000 VND for children 1-1.3 m — prices are a reference, check at the counter",
     "hours": "About 06:00-22:00",
     "type": "attraction",
     "tip": "Go before 08:30; dress with covered shoulders and below the knee."
@@ -841,10 +841,10 @@
     "province_slug": "ninh-binh",
     "address": "Gia Van Commune, Gia Vien District, Ninh Binh Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Van+Long+Lagoon+Ninh+Binh",
-    "price": "About 80,000-100,000 VND (~$3-4) including sightseeing + boat (sources split the price differently — check at the pier)",
+    "price": "About 80,000-150,000 VND (~$3-6) including sightseeing + boat (2026 lists differ: provincial list 100,000 VND per adult / 50,000 VND per child, cooperative notice 130,000 VND boat + 20,000 VND admission — check at the pier)",
     "hours": "Daytime; best 15:30 to sunset",
     "type": "pier",
-    "tip": "Go late afternoon for mirror-still water and birds flying home."
+    "tip": "Go late afternoon for mirror-still water and birds flying home. Boats were suspended after the September 2026 floods and reopening notices have been unclear — call the site on 0963 106 222 before making a special trip."
   },
   {
     "name": "Am Tien Cave (Tuyet Tinh Coc)",
@@ -852,7 +852,7 @@
     "province_slug": "ninh-binh",
     "address": "Yen Thanh Hamlet, Truong Yen Commune, Hoa Lu District, Ninh Binh Province (now Tay Hoa Lu ward)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Am+Tien+Cave+Ninh+Binh",
-    "price": "About 50,000 VND (~$2) — not verified from an official source, check at the gate",
+    "price": "About 100,000 VND (~$4) per adult; children, students and visitors 65+ about 30,000 VND (~$1) (2026 provincial price list; older guides say 50,000 VND — check at the gate)",
     "hours": "Daytime; best in the morning",
     "type": "attraction",
     "tip": "A quiet lake in a rocky valley, a few km from Trang An."
@@ -1105,7 +1105,7 @@
     "province_slug": "sa-pa",
     "address": "120 Le Duan Street, Hoan Kiem District, Hanoi",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Hanoi+Railway+Station+120+Le+Duan+Hanoi",
-    "price": "Train berth to Lao Cai from about 384,000–475,000 VND (~$15–18)",
+    "price": "Train berth to Lao Cai from about 475,000–550,000 VND (~$18–21)",
     "hours": "Not verified — check the timetable at the station or on dsvn.vn",
     "type": "station",
     "tip": "Overnight trains leave late evening; arrive at the station 30 minutes early."
