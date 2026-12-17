@@ -1128,7 +1128,7 @@
     "address": "Hoang Lien Station, Muong Hoa Valley, about 3 km from Sa Pa town centre, Lao Cai Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Sun+World+Fansipan+Legend+Sa+Pa",
     "price": "Cable car return: adult 850,000–900,000 VND (~$33–35; 900,000 VND on Saturdays and holidays), child 1–1.4 m 550,000 VND (~$21), under 1 m free. Muong Hoa mountain train return: 200,000 VND (~$8). Full journey with both funiculars: 1,370,000 VND (~$53) adult.",
-    "hours": "Not verified — published hours vary by source (around 7:30–17:00); check on the day, and check for maintenance closures before you plan around it.",
+    "hours": "Cable car boarding up: Mon–Thu 8:00–14:30, Fri 8:00–15:30, Sat 7:30–15:30, Sun 7:30–14:30; last car down 16:00 (17:00 Fri–Sat). Hours change with season, holidays and weather, and the system closes for maintenance at times — check the Sun World schedule the day before.",
     "type": "attraction",
     "tip": "Go only on a clear morning. If the summit is in cloud from town, save your money for another day — the view is the whole point. The cable car takes about 15 minutes; from the top station it is a climb of about 600 steps to the 3,143 m summit marker, or take the summit funicular."
   },
@@ -1139,7 +1139,7 @@
     "address": "Cat Cat Village, San Sa Ho Commune, about 2–3 km south-west of Sa Pa town, Lao Cai Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Cat+Cat+Village+Sa+Pa",
     "price": "Adult 150,000 VND (~$6), child 1–1.3 m 70,000 VND (~$3), under 1 m free. Cash at the gate.",
-    "hours": "About 6:00–18:00 daily (sources vary slightly; ticket sales end in the late afternoon)",
+    "hours": "About 6:30–18:00 daily (sources vary slightly on the opening time; last cultural show ends about 17:40)",
     "type": "attraction",
     "tip": "The easiest village walk from town — downhill all the way, 2–3 hours with the waterfall and craft stalls. It is the most touristy village, so treat it as a warm-up, not the real thing. Buy tickets only at the official gate and ignore sellers on the road outside."
   },
@@ -1293,7 +1293,7 @@
     "address": "Cat Cat Village, San Sa Ho Commune, about 2–3 km south-west of Sa Pa town, Lao Cai Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Cat+Cat+Village+Sa+Pa",
     "price": "150,000 VND (~$6) per adult; 70,000 VND (~$3) for children 1–1.3 m; free for children under 1 m",
-    "hours": "Not verified — sources disagree (6:30 AM–6:00 PM vs 6:00 AM–9:00 PM)",
+    "hours": "About 6:30–18:00 daily (sources vary slightly on the opening time)",
     "type": "attraction",
     "tip": "Walk down from town (30–45 minutes, downhill) and take a motorbike taxi back up — the return climb is steep. Buy tickets only at the official gate and ignore sellers on the road outside."
   },
