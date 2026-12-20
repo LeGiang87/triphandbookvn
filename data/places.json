@@ -2524,7 +2524,7 @@
     "province_slug": "da-lat",
     "address": "Xuan Huong Lake, city centre, Da Lat City, Lam Dong Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Xuan+Huong+Lake+Da+Lat",
-    "price": "Free to walk around; swan pedal boats roughly 60,000–100,000 VND (~$2–4) per boat (not verified — check at the lake)",
+    "price": "Free to walk around. Swan pedal boats were suspended as of November 2026 while the lake service is re-tendered, with no confirmed reopening date — check at the boat dock before planning on them",
     "hours": "Open all day",
     "type": "viewpoint",
     "tip": "The heart of the city. Walk the 5 km loop at sunrise, when mist sits on the water and the city is quiet, or come at sunset for the lights. The Lam Vien Square flower dome at the lake's edge is the city's most photographed landmark."
@@ -2580,7 +2580,7 @@
     "address": "Nguyen Thi Minh Khai Street, city centre, Da Lat City, Lam Dong Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Da+Lat+Night+Market",
     "price": "Street snacks 20,000–60,000 VND (~$1–2); hot soy milk about 15,000–20,000 VND (~$1)",
-    "hours": "Evenings, roughly 17:00–22:00 (not verified)",
+    "hours": "Evenings, roughly 17:00–23:00; busiest about 19:00–22:00, with some food stalls open later at weekends",
     "type": "market",
     "tip": "The evening ritual: grilled rice paper, roast sweet potatoes, hot soy milk and strawberries. Go hungry, bring small notes, and dress warmly — it gets cold after dark."
   },
@@ -2665,9 +2665,9 @@
     "name": "Van Thanh Flower Village",
     "province": "Da Lat",
     "province_slug": "da-lat",
-    "address": "40 Van Thanh Street, Ward 5, Da Lat, Lam Dong Province",
+    "address": "40 Van Thanh Street, Cam Ly – Da Lat Ward (formerly Ward 5), Da Lat, Lam Dong Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Van+Thanh+Flower+Village+Da+Lat",
-    "price": "Not verified — sources list 40,000–100,000 VND (~$2–4) per adult, and some farms are free",
+    "price": "Village roads free; ticketed flower garden about 100,000 VND (~$4) per adult, about 50,000 VND per child 1.2–1.4 m, under 1.2 m free — a reference price; check at the gate",
     "hours": "7:00 AM–5:00 PM daily",
     "type": "attraction",
     "tip": "Best in the dry season, November to March, when the blooms are at their most vivid. Allow 1–2 hours, and combine it with a coffee farm stop on the same road out of town."
@@ -2678,7 +2678,7 @@
     "province_slug": "da-lat",
     "address": "Than Tho Lake area, Ho Xuan Huong Street, Ward 10, Da Lat, Lam Dong Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Biofresh+Strawberry+Farm+Da+Lat",
-    "price": "Entry about 10,000–20,000 VND (~$0.40–0.80); strawberries roughly 200,000–400,000 VND (~$8–15) per kg in season — check at the farm",
+    "price": "Entry free to about 20,000 VND (~$0.80); strawberries roughly 200,000–300,000 VND (~$8–12) per kg in season — check at the counter; picking your own is generally not allowed",
     "hours": "9:00 AM–6:00 PM daily",
     "type": "attraction",
     "tip": "Best November to April. Bring a hat and sunscreen — the greenhouses are warm — and a small bag for your berries."
@@ -3009,7 +3009,7 @@
     "address": "Phong Dien District, about 20 km south-west of Can Tho city centre, Can Tho City",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Phong+Dien+Floating+Market+Can+Tho",
     "price": "Not verified — boat hire similar to Cai Rang; agree the price before boarding",
-    "hours": "Early morning, roughly 5:00–8:00 (not verified)",
+    "hours": "Early morning, roughly 4:00–8:00; busiest about 5:30–7:00 — arrive before 6:30, as boats thin out fast after 7:00",
     "type": "market",
     "tip": "Smaller and more local than Cai Rang, with fewer tour boats. Best combined with a bicycle ride through the orchard lanes of Phong Dien afterwards. Ask your hotel to arrange a boat the day before."
   },
@@ -3030,7 +3030,7 @@
     "province_slug": "can-tho-mekong",
     "address": "Ben Tre City, Ben Tre Province, about 2.5–3 hours by road from Can Tho City",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Ben+Tre+City+Ben+Tre",
-    "price": "Day-trip boat and car packages vary widely; agree the price with your hotel before you go. Sampan canal rides are typically included in a day tour of about 800,000–1,500,000 VND (~$31–58) per person — not verified at the counter.",
+    "price": "Day-trip boat and car packages vary widely; agree the price with your hotel before you go. Sampan canal rides are included in day tours; a private day tour from Can Tho typically runs about $100–140 (~2,600,000–3,600,000 VND) per person for a small group, while shared group tours cost less per person — a reference range only; agree the price with your hotel before you go.",
     "hours": "Daytime; start early to avoid the midday heat",
     "type": "attraction",
     "tip": "Ben Tre is the coconut capital of the Delta. The classic day is a boat on the wide river, then a hand-rowed sampan through narrow canals under coconut palms, with stops at a coconut candy workshop, a brick kiln and a family orchard. It is touristy in places and still lovely — the canal stretches are the quietest part. Most visitors do Ben Tre as a day trip from Ho Chi Minh City or from Can Tho; either way, go with a small group or a private boat if you can."
@@ -3064,7 +3064,7 @@
     "address": "Hai Ba Trung Street, Ninh Kieu District, Can Tho City",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Ninh+Kieu+Night+Market+Can+Tho",
     "price": "Street snacks 20,000–60,000 VND (~$1–2)",
-    "hours": "Evenings, roughly 17:00–22:00 (not verified)",
+    "hours": "Evenings, roughly 17:00–22:00 or 23:00; busiest about 19:00–21:30",
     "type": "market",
     "tip": "The evening counterpart to the floating market: grilled seafood, fruit shakes, clothes and souvenirs along the riverfront. Eat where locals are queuing."
   },
@@ -3140,7 +3140,7 @@
     "province_slug": "can-tho-mekong",
     "address": "275 My Ai Hamlet, An Binh Ward, Can Tho City",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Muoi+Cuong+Cacao+Garden+Can+Tho",
-    "price": "Entry about 80,000 VND (~$3) per person including a drink; chocolate and cacao products priced in the shop — not verified",
+    "price": "Entry and short tour about 70,000–100,000 VND (~$3–4) per person including a cacao drink or tasting; chocolate and cacao products priced in the shop",
     "hours": "Not verified — sources list 7:00 AM–12:00 PM and 8:00–11:00 AM",
     "type": "attraction",
     "tip": "A 1.2-hectare family cacao farm from the 1960s, about 12 km from the city centre. Check the current opening status before you go — one 2026 listing showed the farm as temporarily closed."
