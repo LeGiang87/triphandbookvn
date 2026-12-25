@@ -698,7 +698,7 @@
     "province_slug": "ninh-binh",
     "address": "120 Le Duan Street, Cua Nam Ward, Hoan Kiem District, Hanoi",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Hanoi+Railway+Station+120+Le+Duan+Hanoi",
-    "price": "Train to Ninh Binh 100,000-230,000 VND (~$4-9)",
+    "price": "Train to Ninh Binh roughly 97,000-260,000 VND (~$4-10)",
     "hours": "Not verified — check dsvn.vn for train times",
     "type": "station",
     "tip": "Take SE7 around 06:00 to arrive in time for a quiet morning boat."
@@ -1512,7 +1512,7 @@
     "province_slug": "hue",
     "address": "Phu Bai Ward, Huong Thuy Town, Hue City (about 14–15 km south of the centre)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Phu+Bai+International+Airport+Hue",
-    "price": "Taxi to the city centre about 190,000 VND (~$7.30) — older source, confirm with the driver. Airport minibus about 50,000 VND (~$1.90) — older source, not recently verified.",
+    "price": "Taxi to the city centre roughly 180,000–300,000 VND (~$7–12) depending on car size and bank of the river — agree the price or use the meter. Airport minibus roughly 50,000–90,000 VND (~$2–3.50) per person when it runs — sources disagree on whether the official shuttle still operates, so check at arrivals.",
     "hours": "Open daily from early morning to late evening",
     "type": "station",
     "tip": "Agree the taxi price before you get in, or book a Grab. The minibus drops off at the main hotels — ask the driver if yours is on the route."
@@ -1523,7 +1523,7 @@
     "province_slug": "hue",
     "address": "2 Bui Thi Xuan Street, Hue City",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Hue+Railway+Station",
-    "price": "Hue–Da Nang train 100,000–250,000 VND (~$4–10)",
+    "price": "Hue–Da Nang train roughly 70,000–290,000 VND (~$3–11)",
     "hours": "Open daily from early morning to late evening (ticket office about 07:30–19:30)",
     "type": "station",
     "tip": "The station is a handsome French colonial building from 1906. Book the daytime SE19/SE20 services for the Hai Van Pass views."
@@ -1732,7 +1732,7 @@
     "province_slug": "da-nang",
     "address": "791 Hai Phong Street, Thanh Khe District, Da Nang",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Da+Nang+Railway+Station",
-    "price": "Da Nang–Hue train 100,000–250,000 VND (~$4–10)",
+    "price": "Da Nang–Hue train roughly 70,000–290,000 VND (~$3–11)",
     "hours": "Open daily from early morning to late evening",
     "type": "station",
     "tip": "Book the daytime SE19/SE20 services for the Hai Van Pass views; night trains pass the coast in the dark."
@@ -2216,7 +2216,7 @@
     "province_slug": "nha-trang",
     "address": "Cam Ranh International Airport, Cam Ranh City, Khanh Hoa Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Cam+Ranh+International+Airport+Nha+Trang",
-    "price": "Airport shuttle bus 50,000–65,000 VND (~$2–$2.50); taxi to central Nha Trang 300,000–400,000 VND (~$12–$15)",
+    "price": "Airport shuttle bus roughly 50,000–75,000 VND (~$2–$3); taxi to central Nha Trang 300,000–400,000 VND (~$12–$15)",
     "hours": "Open 24 hours; shuttle bus runs roughly 05:30–23:00",
     "type": "station",
     "tip": "Ignore the drivers who approach you in the arrivals hall. The official taxi stand is outside, and the shuttle bus stop is clearly signed. If your hotel offers a pickup, take it — it is usually the same price as a taxi with none of the hassle."
@@ -2227,7 +2227,7 @@
     "province_slug": "nha-trang",
     "address": "17 Thai Nguyen Street, Nha Trang, Khanh Hoa Province",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Nha+Trang+Railway+Station",
-    "price": "Train to Ho Chi Minh City from ~347,000 VND (~$13) for a seat; 4-berth sleeper from ~591,000 VND (~$23)",
+    "price": "Train to Ho Chi Minh City: soft seat roughly 290,000–540,000 VND (~$11–21); 4-berth sleeper roughly 530,000–1,140,000 VND (~$20–44)",
     "hours": "Ticket counters open daily; 7 trains a day to Ho Chi Minh City",
     "type": "station",
     "tip": "The station is a 10-minute Grab ride from Tran Phu beach. The overnight SNT1 sleeper (20:20 departure from Nha Trang) is the most popular way back to Saigon."
@@ -2711,7 +2711,7 @@
     "province_slug": "ho-chi-minh-city",
     "address": "1 Nguyen Thong Street, Ho Chi Minh City",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Saigon+Railway+Station+Ho+Chi+Minh+City",
-    "price": "Train to Nha Trang from ~347,000 VND (~$13) for a seat; sleeper berths from ~591,000 VND (~$23)",
+    "price": "Train to Nha Trang: soft seat roughly 290,000–540,000 VND (~$11–21); sleeper berths roughly 530,000–1,140,000 VND (~$20–44)",
     "hours": "Ticket counters open daily; trains run day and night — check the timetable before you go",
     "type": "station",
     "tip": "Book sleeper berths a few days ahead in high season; lower berths cost more but are easier to climb into."
