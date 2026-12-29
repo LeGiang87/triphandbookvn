@@ -16,7 +16,7 @@
     "province_slug": "hanoi",
     "address": "120 Le Duan Street, Van Mieu - Quoc Tu Giam Ward, Hanoi (formerly Cua Nam Ward, Hoan Kiem District)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Hanoi+Railway+Station+120+Le+Duan+Hanoi",
-    "price": "Train to Ninh Binh 100,000-230,000 VND (~$4-9)",
+    "price": "Train to Ninh Binh roughly 97,000-260,000 VND (~$4-10)",
     "hours": "Not verified — check dsvn.vn for train times",
     "type": "station",
     "tip": "Bus 86 from the airport ends here, a short walk from the Old Quarter."
@@ -1534,7 +1534,7 @@
     "province_slug": "hue",
     "address": "23 Thang 8 Street, Hue City (enter through Ngo Mon Gate)",
     "maps_url": "https://www.google.com/maps/search/?api=1&query=Hue+Imperial+City",
-    "price": "Adult 200,000 VND (~$7.70); children 7–12: 40,000 VND (~$1.50); under 7 free. Combo tickets (valid 2 days): Citadel + 2 tombs 420,000 VND (~$16); Citadel + 3 tombs 530,000 VND (~$20). Audio guide 150,000 VND (~$5.80).",
+    "price": "Adult 200,000 VND (~$7.70); children 7–12: 40,000 VND (~$1.50); under 7 free. Combo tickets: Citadel + 2 tombs 420,000 VND (~$16); Citadel + 3 tombs 530,000 VND (~$20, valid up to 2 days); all-sites ticket 600,000 VND (~$23, valid up to 5 days). Audio guide 150,000 VND (~$5.80).",
     "hours": "Summer (16 March–15 October) ticket sales 06:30–17:30, site closes about 18:30; winter (16 October–15 March) ticket sales 07:00–17:00, site closes about 18:00",
     "type": "attraction",
     "tip": "The Citadel is huge — allow at least 3 hours, and come early for the changing of the guard at Ngo Mon Gate around 08:00. The Thai Hoa Palace restoration was completed in 2025 and is open again. E-tickets are available at eticket.hueworldheritage.org.vn. The combo ticket is the best value if you plan to visit the tombs."
